@@ -4,8 +4,12 @@ function App() {
   return (
     <div>
       <h1>Hello, this is my first aws app</h1>
+      <p>This is a simple paragraph.</p>
     </div>
   )
 }
 
 export default App
+
+
+///var/www/html/react-app-for-aws-deploy/dist  
