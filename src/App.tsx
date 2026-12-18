@@ -15,4 +15,3 @@ function App() {
 export default App
 
 
-///var/www/html/react-app-for-aws-deploy/dist  
