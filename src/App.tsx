@@ -5,6 +5,8 @@ function App() {
     <div>
       <h1>Hello, this is my first aws app</h1>
       <p>This is a simple paragraph.</p>
+
+      <p>authenticated deployment process is complete.</p>
     </div>
   )
 }
